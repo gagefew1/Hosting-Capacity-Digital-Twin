@@ -1,0 +1,9 @@
+KWP = 4.0 #Home solar size
+FLEX_FRAC = 0.5 #no. of homes with flexible devices
+P_MAX = 3.0 # flex device rating
+E_DEV = 6.0 #energy each device needs per day, kWh 
+WIN = (7.0, 21.0) # Hours flex devices may run, UTC
+T_UNC = 17.0 #start time of Uncontrolled case
+PF = 0.95 # demand power factor
+V_HI_V, V_LO_V = 253.0, 216.2 #UK grid voltage limits
+V_PH = 416 / 3 ** 0.5 # phase voltage 1pu

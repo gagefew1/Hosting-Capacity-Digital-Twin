@@ -1,0 +1,11 @@
+__pycache__/
+*.pkl
+*.parquet
+*.mat
+!Digital Twin/network.mat
+!Digital Twin/twin_inputs/year_inputs_pen60.mat
+upgrade.zip
+hosting_capacity_daily_*.csv
+twin_year_*_V100.csv
+.pytest_cache/
+~$*

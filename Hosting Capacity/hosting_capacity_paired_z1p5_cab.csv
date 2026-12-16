@@ -1,0 +1,7 @@
+V0,compare,threshold_pct_days,wins,ties,losses,mean_gain_pts
+1.04,ML vs NoFlex,0,5,0,0,21.0
+1.04,ML vs NoFlex,5,5,0,0,22.0
+1.04,ML vs Persistence,0,5,0,0,8.0
+1.04,ML vs Persistence,5,5,0,0,6.0
+1.04,Perfect vs ML,0,5,0,0,5.0
+1.04,Perfect vs ML,5,5,0,0,8.0
